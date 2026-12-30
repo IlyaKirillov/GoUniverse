@@ -115,7 +115,7 @@ CKGSRoomListWindow.prototype.private_CreateFindInput = function(sInputId, oParen
 	var oFindInput = document.createElement("input");
 	oFindInput.setAttribute("id", sInputId);
 	oFindInput.setAttribute("style", "position:absolute;padding:0;margin:0;");
-	oFindInput.setAttribute("oncontextmenu", "return false;");
+	oFindInput.oncontextmenu = function() { return false; };
 
 	oFindInput.type           = "text";
 	oFindInput.maxLength      = "256";

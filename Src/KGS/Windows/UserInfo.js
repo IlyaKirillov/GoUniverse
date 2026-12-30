@@ -346,7 +346,7 @@ CKGSUserInfoWindow.prototype.OnUserAvatar = function()
 	oImg.style.float  = "right";
 	oImg.style.width  = "141px";
 	oImg.style.height = "200px";
-	oImg.src          = "http://files.gokgs.com/avatars/" + this.m_sUserName + ".jpg";
+	oImg.src          = "https://files.gokgs.com/avatars/" + this.m_sUserName + ".jpg";
 	this.m_oAvatarDiv.appendChild(oImg);
 };
 CKGSUserInfoWindow.prototype.OnUserGameArchive = function(oMessage)
@@ -2697,9 +2697,9 @@ CKGSUserInfoGameArchiveRecord.prototype.private_ParseAbjourned = function(sScore
 };
 CKGSUserInfoGameArchiveRecord.prototype.private_ParseUrl = function(nRevision)
 {
-	// http://files.gokgs.com/games/year/month/day/white-black-revision.sgf
+	// https://files.gokgs.com/games/year/month/day/white-black-revision.sgf
 
-	var sUrl = "http://files.gokgs.com/games/";
+	var sUrl = "https://files.gokgs.com/games/";
 
 	var sYear  = this.m_oDate.getUTCFullYear();
 	var sMonth = this.m_oDate.getUTCMonth() + 1;

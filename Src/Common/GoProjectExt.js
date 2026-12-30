@@ -1784,7 +1784,7 @@ CGoUniverseDrawingCountingScores.prototype.private_CreateDiv = function(oParent)
 {
 	var oElement = document.createElement("div");
 	oElement.setAttribute("style", "position:absolute;padding:0;margin:0;");
-	oElement.setAttribute("oncontextmenu", "return false;");
+	oElement.oncontextmenu = function() { return false; };
 	oParent.appendChild(oElement);
 	return oElement;
 };
@@ -2019,7 +2019,7 @@ CGoUniverseDrawingReviewPanel.prototype.private_CreateDiv = function(oParent)
 {
 	var oElement = document.createElement("div");
 	oElement.setAttribute("style", "position:absolute;padding:0;margin:0;");
-	oElement.setAttribute("oncontextmenu", "return false;");
+	oElement.oncontextmenu = function() { return false; };
 	oParent.appendChild(oElement);
 	return oElement;
 };

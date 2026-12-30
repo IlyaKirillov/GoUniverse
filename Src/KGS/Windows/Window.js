@@ -88,7 +88,7 @@ function CreateKGSWindow(nWindowType, oPr)
 		var oDiv = document.createElement("div");
 		oDiv.setAttribute("id", sId);
 		oDiv.setAttribute("style", "position:absolute;padding:0;margin:0;width:500px;height:500px;left:300px;top:300px;");
-		oDiv.setAttribute("oncontextmenu", "return false;");
+		oDiv.oncontextmenu = function() { return false; };
 
 		var oContainerDiv = document.getElementById(sParentId);
 		oContainerDiv.appendChild(oDiv);
