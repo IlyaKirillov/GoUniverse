@@ -1265,9 +1265,10 @@ CGoUniverseApplication.prototype.private_CloseAllWindows = function()
 };
 CGoUniverseApplication.prototype.private_CollapsePopups = function(bFast)
 {
-	for (var nIndex = 0, nCount = this.m_arrPopups.length; nIndex < nCount; ++nIndex)
+	var arrPopups = this.m_arrPopups.slice();
+	for (var nIndex = 0, nCount = arrPopups.length; nIndex < nCount; ++nIndex)
 	{
-		this.m_arrPopups[nIndex].Hide(bFast);
+		arrPopups[nIndex].Hide(bFast);
 	}
 };
 CGoUniverseApplication.prototype.private_RemoveAllPopups = function()

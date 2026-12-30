@@ -121,6 +121,18 @@ CVisualPopup.prototype.Hide = function(bFast)
 	var oHandler = this.m_oHandler;
 	if ("none" !== this.m_oHtmlElement.style.display)
 	{
+		if (null !== this.m_nTransitionId)
+		{
+			clearTimeout(this.m_nTransitionId);
+			this.m_nTransitionId = null;
+		}
+
+		if (null !== this.m_nShowId)
+		{
+			clearTimeout(this.m_nShowId);
+			this.m_nShowId = null;
+		}
+
 		if (oHandler.OnHidePopup)
 			oHandler.OnHidePopup(oThis);
 
@@ -133,18 +145,6 @@ CVisualPopup.prototype.Hide = function(bFast)
 		}
 		else
 		{
-			if (null !== oThis.m_nTransitionId)
-			{
-				clearTimeout(oThis.m_nTransitionId);
-				oThis.m_nTransitionId = null;
-			}
-
-			if (null !== oThis.m_nShowId)
-			{
-				clearTimeout(oThis.m_nShowId);
-				oThis.m_nShowId = null;
-			}
-
 			this.m_nTransitionId = setTimeout(function()
 			{
 				if (true === oThis.m_bDestroyOnHide)
